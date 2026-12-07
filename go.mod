@@ -4,7 +4,7 @@ go 1.25.5
 
 require (
 	github.com/charmbracelet/bubbles v0.21.0
-	github.com/charmbracelet/lipgloss v1.1.0
+	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/charmbracelet/x/ansi v0.8.0
 	github.com/charmbracelet/x/term v0.2.1
 	github.com/creack/pty v1.1.24
